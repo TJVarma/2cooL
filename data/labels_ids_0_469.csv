@@ -1,0 +1,3 @@
+video,Incident window start frame,Incident Detection,Crash Severity,Ego-car involved,Incident Recognition,Number of Bicyclists/Scooters,Number of animals involved,Number of pedestrians involved,Number of vehicles involved (excluding ego-car),Caption Before Incident,Reason of Incident,pl_weight
+0,23,0,0. No Crash,0,vehicle ahead,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.65
+469,85,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,6,3,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5894667592540553

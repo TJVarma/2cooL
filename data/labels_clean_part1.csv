@@ -1,0 +1,101 @@
+video,Incident window start frame,Incident Detection,Crash Severity,Ego-car involved,Incident Recognition,Number of Bicyclists/Scooters,Number of animals involved,Number of pedestrians involved,Number of vehicles involved (excluding ego-car),Caption Before Incident,Reason of Incident,pl_weight
+0,23,0,0. No Crash,0,vehicle ahead,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+1,64,0,0. No Crash,0,pedestrian on the road,0,0,4,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+10,18,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+100,43,0,0. No Crash,0,vehicle ahead,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+101,10,0,0. No Crash,0,pedestrian on the road,0,0,1,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+102,167,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+103,89,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+104,142,0,0. No Crash,0,pedestrian on the road,0,0,4,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+105,44,0,0. No Crash,0,vehicle ahead,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+106,3,0,0. No Crash,0,vehicle ahead,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+107,91,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+108,28,0,0. No Crash,0,vehicle ahead,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+109,135,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+11,77,0,0. No Crash,0,vehicle ahead,0,0,0,18,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+110,221,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+111,271,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+112,78,0,0. No Crash,0,vehicle ahead,0,0,0,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+113,33,0,0. No Crash,0,vehicle ahead,0,0,0,11,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+114,62,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+115,132,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+116,177,0,0. No Crash,0,pedestrian on the road,1,1,10,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+117,242,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+118,200,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+119,163,0,0. No Crash,0,vehicle ahead,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+12,298,0,0. No Crash,0,pedestrian on the road,4,0,9,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+120,191,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+121,51,0,0. No Crash,0,pedestrian on the road,0,0,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+122,200,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+123,53,0,0. No Crash,0,pedestrian on the road,0,0,1,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+124,219,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+125,88,0,0. No Crash,0,pedestrian on the road,0,0,2,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+126,26,0,0. No Crash,0,pedestrian on the road,0,0,1,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+127,223,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+128,128,0,0. No Crash,0,pedestrian on the road,2,0,3,18,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+129,5,0,0. No Crash,0,vehicle ahead,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+13,156,0,0. No Crash,0,vehicle ahead,0,0,0,14,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+130,21,0,0. No Crash,0,pedestrian on the road,0,0,1,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+131,19,0,0. No Crash,0,vehicle ahead,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+132,130,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+133,160,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+134,104,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+135,310,0,0. No Crash,0,pedestrian on the road,0,0,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+136,186,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+137,1,0,0. No Crash,0,pedestrian on the road,0,0,1,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+138,46,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+139,177,0,0. No Crash,0,vehicle ahead,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+14,80,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+140,10,0,0. No Crash,0,pedestrian on the road,4,0,10,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+141,100,0,0. No Crash,0,pedestrian on the road,0,0,2,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+142,139,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+143,12,0,0. No Crash,0,vehicle ahead,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+144,200,0,0. No Crash,0,vehicle ahead,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+145,100,0,0. No Crash,0,pedestrian on the road,0,0,3,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+146,1,0,0. No Crash,0,vehicle ahead,0,0,0,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+147,16,0,0. No Crash,0,vehicle ahead,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+148,3,0,0. No Crash,0,vehicle ahead,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+149,154,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+15,318,0,0. No Crash,0,vehicle ahead,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+150,1,0,0. No Crash,0,vehicle ahead,0,0,0,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+151,6,0,0. No Crash,0,pedestrian on the road,0,0,1,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+152,74,0,0. No Crash,0,vehicle ahead,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+153,1,0,0. No Crash,0,pedestrian on the road,0,0,1,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+154,4,0,0. No Crash,0,pedestrian on the road,0,0,2,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+155,259,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+156,162,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+157,170,0,0. No Crash,0,pedestrian on the road,0,0,2,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+158,289,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+159,212,0,0. No Crash,0,vehicle ahead,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+16,269,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+160,138,0,0. No Crash,0,vehicle ahead,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+161,180,0,0. No Crash,0,pedestrian on the road,0,0,1,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+162,177,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+163,133,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+164,45,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+165,39,0,0. No Crash,0,vehicle ahead,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+166,1,0,0. No Crash,0,pedestrian on the road,0,0,1,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+167,152,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+168,81,0,0. No Crash,0,vehicle ahead,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+169,1,0,0. No Crash,0,pedestrian on the road,0,0,4,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+17,1,0,0. No Crash,0,vehicle ahead,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+170,28,0,0. No Crash,0,pedestrian on the road,0,0,3,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+171,45,0,0. No Crash,0,pedestrian on the road,0,0,1,27,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+172,291,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+173,127,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+174,94,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+175,273,0,0. No Crash,0,vehicle ahead,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+176,2,0,0. No Crash,0,vehicle ahead,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+177,281,0,0. No Crash,0,vehicle ahead,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+178,216,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+179,179,0,0. No Crash,0,vehicle ahead,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+18,1,0,0. No Crash,0,pedestrian on the road,1,0,4,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+180,10,0,0. No Crash,0,vehicle ahead,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+181,135,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+182,12,0,0. No Crash,0,vehicle ahead,0,0,0,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+183,77,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+184,187,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+185,85,0,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+186,50,0,0. No Crash,0,vehicle ahead,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+187,89,0,0. No Crash,0,vehicle ahead,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+188,37,0,0. No Crash,0,vehicle ahead,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75

@@ -1,0 +1,662 @@
+video,Incident window start frame,Incident Detection,Crash Severity,Ego-car involved,Incident Recognition,Number of Bicyclists/Scooters,Number of animals involved,Number of pedestrians involved,Number of vehicles involved (excluding ego-car),Caption Before Incident,Reason of Incident,pl_weight
+0,47,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,62,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.46038827447304853
+1,48,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,4,6,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5000864342934608
+10,18,0,0. No Crash,1,vehicle overtakes,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+100,43,0,0. No Crash,1,vehicle overtakes,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+101,319,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7868071256525966
+102,167,-1,0. No Crash,0,unknown,0,0,2,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+103,89,-1,0. No Crash,0,unknown,0,0,4,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+104,142,0,0. No Crash,1,pedestrian on the road,0,0,7,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+105,44,0,0. No Crash,1,vehicle overtakes,0,0,0,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+106,125,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,68,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6165566316972695
+107,9,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.518085948157106
+108,29,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8253832536935806
+109,5,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,2,0,48,60,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5315870715555836
+11,77,0,0. No Crash,1,vehicle overtakes,0,0,0,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+110,221,0,0. No Crash,1,vehicle overtakes,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+111,43,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,10,62,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.564098205208868
+112,78,0,0. No Crash,1,vehicle overtakes,0,0,0,23,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+113,41,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6352225213723218
+114,62,-1,0. No Crash,0,unknown,0,0,6,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+115,132,0,0. No Crash,1,vehicle overtakes,0,0,2,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+116,41,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,2,1,27,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4822111038388743
+117,242,-1,0. No Crash,0,unknown,0,0,1,9,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+118,200,-1,0. No Crash,0,unknown,0,0,0,8,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+119,163,0,0. No Crash,1,vehicle overtakes,1,0,4,116,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+12,53,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,7,0,22,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8866519242525102
+120,191,-1,0. No Crash,0,unknown,0,0,0,8,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+121,51,0,0. No Crash,1,vehicle overtakes,0,0,1,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+122,200,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+123,211,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,2,0,27,44,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7219545909773546
+124,43,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,124,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6540152684584002
+125,72,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6341508128754401
+126,77,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,6,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.696087127327919
+127,223,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+128,3,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,4,1,11,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7674146567599437
+129,59,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,15,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7431118373363148
+13,46,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,67,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6894014511094093
+130,123,1,3. Ego-car collided with at-least one person or cyclist,1,ego-car hits a pedestrian,0,2,12,12,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.,0.6500629089375687
+131,19,0,0. No Crash,1,vehicle overtakes,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+132,11,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,2,0,6,28,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6096133671714896
+133,20,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7723381465673447
+134,7,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,9,47,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5392274425308687
+135,310,0,0. No Crash,1,pedestrian on the road,0,0,4,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+136,186,0,0. No Crash,1,vehicle overtakes,0,0,0,47,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+137,1,0,0. No Crash,1,vehicle overtakes,0,0,6,34,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+138,46,0,0. No Crash,1,vehicle overtakes,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+139,177,0,0. No Crash,1,vehicle overtakes,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+14,60,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7542062318325043
+140,37,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,8,0,22,3,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7956787979555767
+141,100,0,0. No Crash,1,vehicle overtakes,0,0,5,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+142,139,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+143,12,0,0. No Crash,1,vehicle overtakes,0,0,0,35,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+144,236,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,4,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8819345359916873
+145,167,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,13,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6637753274049325
+146,53,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,68,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7978049468434922
+147,76,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.7853656268543029
+148,3,0,0. No Crash,1,vehicle overtakes,0,0,5,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+149,154,-1,0. No Crash,0,unknown,0,0,0,15,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+15,318,0,0. No Crash,1,vehicle overtakes,0,0,0,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+150,299,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,3,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8012635241703773
+151,250,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,17,30,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7878250460537477
+152,74,0,0. No Crash,1,vehicle overtakes,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+153,1,0,0. No Crash,1,pedestrian on the road,0,0,4,49,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+154,83,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,2,0,10,45,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.4719495697892704
+155,259,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+156,162,-1,0. No Crash,0,unknown,0,0,0,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+157,170,0,0. No Crash,1,pedestrian on the road,0,0,2,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+158,289,0,0. No Crash,1,pedestrian on the road,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+159,212,0,0. No Crash,1,vehicle overtakes,0,1,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+16,269,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+160,138,0,0. No Crash,1,vehicle overtakes,0,0,2,46,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+161,180,0,0. No Crash,1,vehicle overtakes,0,0,2,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+162,177,-1,0. No Crash,0,unknown,0,0,1,13,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+163,133,0,0. No Crash,1,vehicle overtakes,0,0,0,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+164,45,0,0. No Crash,1,pedestrian on the road,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+165,39,0,0. No Crash,1,vehicle overtakes,0,0,0,21,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+166,189,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,3,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7339029116146396
+167,32,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,49,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6301706019597931
+168,81,0,0. No Crash,1,vehicle overtakes,0,0,0,29,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+169,17,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,11,8,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5182060582759558
+17,1,0,0. No Crash,1,vehicle overtakes,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+170,16,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7619523650407791
+171,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,63,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8491492528399467
+172,291,0,0. No Crash,1,pedestrian on the road,0,0,2,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+173,131,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,8,11,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5346172979635628
+174,94,-1,0. No Crash,0,unknown,0,0,3,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+175,273,0,0. No Crash,1,vehicle overtakes,0,0,0,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+176,82,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,2,21,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.7275560981035233
+177,408,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7479203885793686
+178,175,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,1,66,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8041175770759582
+179,204,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,3,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7963095891475678
+18,9,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,1,0,12,22,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7834293078527585
+180,108,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,2,22,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.6493059674583459
+181,114,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8850265781511948
+182,12,0,0. No Crash,1,vehicle overtakes,0,0,0,55,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+183,77,-1,0. No Crash,0,unknown,0,0,0,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+184,68,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8462499248981475
+185,85,-1,0. No Crash,0,unknown,0,0,0,14,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+186,50,0,0. No Crash,1,vehicle overtakes,0,0,0,19,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+187,89,0,0. No Crash,1,vehicle overtakes,0,0,0,19,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+188,80,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,75,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.675174660300211
+189,77,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,3,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7435590809583664
+19,259,-1,0. No Crash,0,unknown,0,0,1,32,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+190,321,0,0. No Crash,1,vehicle overtakes,0,0,6,94,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+191,57,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,35,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5146784824119346
+192,53,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+193,56,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,8,74,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6156570767208801
+194,138,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6361686965650515
+195,240,0,0. No Crash,1,pedestrian on the road,0,1,6,36,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+196,39,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,19,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6584966057538986
+197,288,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6053889326589935
+198,110,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8370551484823227
+199,57,-1,0. No Crash,0,unknown,0,0,0,17,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+2,422,0,0. No Crash,1,vehicle overtakes,0,1,0,19,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+20,102,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,80,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.684430738812871
+200,7,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,1,8,10,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6526242137137249
+201,281,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5452427239213928
+202,89,-1,0. No Crash,0,unknown,0,0,4,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+203,57,0,0. No Crash,1,vehicle overtakes,0,2,2,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+204,176,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8902270078659058
+205,140,0,0. No Crash,1,animal on the road,0,1,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+206,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7499735927940133
+207,24,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8645260709031518
+208,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,3,12,35,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5113013197158379
+209,174,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,4,0,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7838837723859683
+21,6,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8223298746347427
+210,40,0,0. No Crash,1,vehicle overtakes,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+211,59,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6160372722993641
+212,21,0,0. No Crash,1,pedestrian on the road,0,1,9,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+213,74,0,0. No Crash,1,vehicle overtakes,0,0,18,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+214,37,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,2,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6615121924877166
+215,15,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7498371249437332
+216,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,156,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.858369265794754
+217,52,0,0. No Crash,1,vehicle overtakes,0,0,0,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+218,149,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,83,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7384504566887536
+219,17,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,2,1,52,8,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5565447293942691
+22,310,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8045163321495056
+220,192,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.758885926604271
+221,3,0,0. No Crash,1,vehicle overtakes,0,0,3,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+222,94,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5354772734645138
+223,150,-1,0. No Crash,0,unknown,0,0,0,11,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+224,86,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,19,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7751725565362335
+225,1,0,0. No Crash,1,vehicle overtakes,0,0,0,87,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+226,95,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,24,21,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6364351201406786
+227,153,-1,0. No Crash,0,unknown,0,0,23,52,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+228,404,0,0. No Crash,1,vehicle overtakes,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+229,77,-1,0. No Crash,0,unknown,0,0,1,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+23,77,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8883636444807053
+230,87,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7468661051588572
+231,83,0,0. No Crash,1,vehicle overtakes,0,0,0,33,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+232,369,0,0. No Crash,1,vehicle overtakes,0,0,0,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+233,206,0,0. No Crash,1,vehicle overtakes,0,0,1,17,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+234,16,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7813924565174195
+235,185,0,0. No Crash,1,vehicle overtakes,0,0,0,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+236,166,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,1,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7039785963556187
+237,3,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+238,46,0,0. No Crash,1,pedestrian on the road,6,0,6,37,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+239,81,0,0. No Crash,1,animal on the road,0,4,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+24,98,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,7,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8525464075897752
+240,148,-1,0. No Crash,0,unknown,0,0,0,43,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+241,54,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4591109495436074
+242,22,0,0. No Crash,1,vehicle overtakes,0,0,0,29,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+243,79,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6581600067686754
+244,31,0,0. No Crash,1,vehicle overtakes,0,0,0,19,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+245,99,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,2,0,7,39,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.598557765135195
+246,27,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+247,295,0,0. No Crash,1,vehicle overtakes,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+248,58,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,42,52,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.37891525207576504
+249,92,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,98,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7787185499230671
+25,119,0,0. No Crash,1,vehicle overtakes,0,0,0,27,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+250,61,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7469077473878861
+251,56,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,60,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8989557713270188
+252,130,0,0. No Crash,1,vehicle overtakes,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+253,3,0,0. No Crash,1,vehicle overtakes,0,1,14,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+254,146,0,0. No Crash,1,vehicle overtakes,0,0,0,60,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+255,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.904275918006897
+256,37,0,0. No Crash,1,vehicle overtakes,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+257,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,115,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8450884101125921
+258,154,-1,0. No Crash,0,unknown,0,0,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+259,71,0,0. No Crash,1,vehicle overtakes,1,0,12,60,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+26,456,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5256796839455444
+260,152,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+261,10,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,4,61,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.679486533993199
+262,74,0,0. No Crash,1,vehicle overtakes,0,0,10,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+263,6,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,1,0,5,52,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6805795946462827
+264,6,0,0. No Crash,1,vehicle overtakes,0,0,5,46,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+265,46,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,64,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8257077741622925
+266,31,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,48,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7082344943284988
+267,134,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6857661069152899
+268,56,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,99,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7889745599995582
+269,1,0,0. No Crash,1,vehicle overtakes,0,0,2,23,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+27,45,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,5,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7407631740890305
+270,217,0,0. No Crash,1,vehicle overtakes,0,0,0,11,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+271,172,-1,0. No Crash,0,unknown,0,0,0,58,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+272,94,0,0. No Crash,1,vehicle overtakes,0,0,0,26,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+273,386,0,0. No Crash,1,vehicle overtakes,0,0,1,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+274,291,-1,0. No Crash,0,unknown,0,0,1,14,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+275,19,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,5,0,59,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7254217906649134
+276,98,-1,0. No Crash,0,unknown,0,0,4,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+277,111,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,2,48,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8768339633941651
+278,266,0,0. No Crash,1,vehicle overtakes,0,0,0,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+279,205,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6848033988475799
+28,494,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7563090509176255
+280,97,0,0. No Crash,1,animal on the road,0,1,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+281,271,-1,0. No Crash,0,unknown,0,0,0,21,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+282,273,-1,0. No Crash,0,unknown,0,0,4,25,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+283,1,0,0. No Crash,1,vehicle overtakes,0,0,3,82,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+284,116,-1,0. No Crash,0,unknown,0,0,0,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+285,184,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,2,2,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7422711728926359
+286,1,0,0. No Crash,1,vehicle overtakes,0,0,1,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+287,65,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8619299340248108
+288,1,0,0. No Crash,1,vehicle overtakes,0,1,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+289,38,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,16,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6372099890327533
+29,114,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+290,16,0,0. No Crash,1,pedestrian on the road,0,1,2,52,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+291,51,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8988063186407089
+292,1,0,0. No Crash,1,vehicle overtakes,0,0,0,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+293,216,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.858686910867691
+294,1,0,0. No Crash,1,vehicle overtakes,0,0,0,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+295,106,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+296,53,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,67,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6031262691705659
+297,57,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,10,0,18,73,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7094855345780483
+298,94,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,3,90,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.4733233366132455
+299,121,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,66,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8938168376684189
+3,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4501557459357168
+30,147,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+300,70,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7461639052629472
+301,62,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+302,2,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,1,3,11,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7796763293831539
+303,47,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,1,1,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6679683619737625
+304,52,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,29,2,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.67371262550354
+305,150,-1,0. No Crash,0,unknown,1,0,16,45,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+306,66,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,1,0,9,88,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.39658425450094825
+307,168,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,1,0,10,41,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5507056801318597
+308,21,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,12,70,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8701084941625595
+309,13,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,9,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6761754447221756
+31,101,0,0. No Crash,1,vehicle overtakes,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+310,4,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,3,5,113,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5030179744480108
+311,125,-1,0. No Crash,0,unknown,0,0,2,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+312,37,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,4,21,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.6106431564377166
+313,388,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+314,72,0,0. No Crash,1,vehicle overtakes,0,0,0,51,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+315,146,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7262483245780368
+316,11,1,3. Ego-car collided with at-least one person or cyclist,1,ego-car hits a pedestrian,0,0,11,102,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.,0.34709807076683746
+317,34,0,0. No Crash,1,vehicle overtakes,0,0,0,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+318,124,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,1,1,17,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6903291873365204
+319,149,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,6,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.662551733395332
+32,107,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+320,63,-1,0. No Crash,0,unknown,0,0,4,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+321,223,-1,0. No Crash,0,unknown,0,0,0,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+322,82,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5253530376086382
+323,8,0,0. No Crash,1,vehicle overtakes,0,0,1,41,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+324,37,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,2,2,5,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6787981116771697
+325,145,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+326,33,0,0. No Crash,1,vehicle overtakes,0,0,1,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+327,272,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+328,45,0,0. No Crash,1,vehicle overtakes,0,0,0,52,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+329,251,-1,0. No Crash,0,unknown,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+33,65,-1,0. No Crash,0,unknown,0,0,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+330,20,0,0. No Crash,1,vehicle overtakes,0,1,11,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+331,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,10,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6550085202970655
+332,18,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,3,80,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.9242850482463837
+333,7,-1,0. No Crash,0,unknown,0,0,14,49,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+334,190,-1,0. No Crash,0,unknown,0,0,4,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+335,3,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,2,14,9,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.7295830822200258
+336,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6929187232255936
+337,1,0,0. No Crash,1,pedestrian on the road,0,0,1,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+338,52,0,0. No Crash,1,vehicle overtakes,0,0,0,42,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+339,205,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+34,1,0,0. No Crash,1,animal on the road,0,1,2,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+340,508,-1,0. No Crash,0,unknown,0,0,0,23,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+341,85,0,0. No Crash,1,vehicle overtakes,0,0,1,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+342,45,0,0. No Crash,1,vehicle overtakes,0,0,4,49,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+343,107,0,0. No Crash,1,pedestrian on the road,0,2,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+344,62,0,0. No Crash,1,vehicle overtakes,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+345,448,0,0. No Crash,1,vehicle overtakes,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+346,23,0,0. No Crash,1,vehicle overtakes,0,0,3,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+347,151,-1,0. No Crash,0,unknown,0,0,0,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+348,61,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,4,14,41,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6403222108828444
+349,241,-1,0. No Crash,0,unknown,0,0,1,19,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+35,24,0,0. No Crash,1,vehicle overtakes,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+350,54,0,0. No Crash,1,pedestrian on the road,0,0,2,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+351,56,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.9037472993135452
+352,23,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6776495168945638
+353,217,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,1,0,5,26,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.3872853212139692
+354,91,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,3,6,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7249353229508337
+355,210,-1,0. No Crash,0,unknown,0,0,0,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+356,128,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,39,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7233868035732461
+357,55,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+358,43,-1,0. No Crash,0,unknown,0,0,2,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+359,168,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,2,46,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6912191383525468
+36,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.814008503112094
+360,4,0,0. No Crash,1,vehicle overtakes,0,0,3,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+361,1,0,0. No Crash,1,vehicle overtakes,0,0,9,18,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+362,307,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4530152862075876
+363,92,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+364,80,0,0. No Crash,1,vehicle overtakes,0,0,3,32,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+365,52,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,2,24,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.7563171064853669
+366,19,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7306666220603084
+367,3,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,3,1,20,39,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7294063135540925
+368,249,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5962240444625508
+369,20,0,0. No Crash,1,vehicle overtakes,0,1,3,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+37,143,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.840171292315
+370,233,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6636460019478186
+371,121,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+372,68,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,7,67,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6191520757509564
+373,66,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+374,76,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,6,53,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4163433840660984
+375,7,0,0. No Crash,1,vehicle overtakes,0,0,8,65,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+376,42,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5301356593706097
+377,6,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,82,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6595668484786621
+378,9,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,1,0,6,5,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6666839731277243
+379,11,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,13,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6587539354960457
+38,119,0,0. No Crash,1,vehicle overtakes,0,0,1,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+380,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,72,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5078533108725214
+381,5,0,0. No Crash,1,vehicle overtakes,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+382,370,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,5,4,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5555997443361944
+383,209,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,7,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.743628198504448
+384,13,0,0. No Crash,1,vehicle overtakes,0,0,2,23,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+385,293,-1,0. No Crash,0,unknown,0,0,0,30,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+386,84,0,0. No Crash,1,animal on the road,0,1,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+387,395,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6182781650292285
+388,109,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,19,9,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.4034079170635323
+389,1,0,0. No Crash,1,vehicle overtakes,0,0,0,19,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+39,59,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,7,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4529376426132328
+390,185,-1,0. No Crash,0,unknown,0,0,1,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+391,246,-1,0. No Crash,0,unknown,0,0,1,22,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+392,203,0,0. No Crash,1,pedestrian on the road,0,0,1,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+393,188,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+394,12,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,8,65,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8063354122638702
+395,342,0,0. No Crash,1,pedestrian on the road,0,0,8,21,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+396,32,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,46,94,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8328994463796147
+397,53,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6789598390999738
+398,65,0,0. No Crash,1,vehicle overtakes,0,0,0,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+399,45,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6750382357835769
+4,77,0,0. No Crash,1,vehicle overtakes,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+40,128,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+400,8,0,0. No Crash,1,vehicle overtakes,0,0,0,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+401,3,0,0. No Crash,1,vehicle overtakes,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+402,28,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7626934633882091
+403,111,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,71,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8877424031496048
+404,1,0,0. No Crash,1,pedestrian on the road,0,0,4,18,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+405,2,0,0. No Crash,1,vehicle overtakes,0,0,0,22,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+406,256,0,0. No Crash,1,vehicle overtakes,0,0,1,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+407,117,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+408,72,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5840013891554617
+409,197,-1,0. No Crash,0,unknown,0,0,27,8,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+41,74,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,10,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5990599774086989
+410,29,0,0. No Crash,1,vehicle overtakes,0,1,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+411,51,-1,0. No Crash,0,unknown,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+412,250,0,0. No Crash,1,vehicle overtakes,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+413,158,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+414,502,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7035361501048933
+415,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,37,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8839256137609482
+416,170,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8000527518828766
+417,73,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,13,56,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7662340658142871
+418,53,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,29,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8438344923867165
+419,185,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+42,1,0,0. No Crash,1,vehicle overtakes,0,0,2,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+420,195,-1,0. No Crash,0,unknown,0,0,0,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+421,295,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8236864823102951
+422,133,0,0. No Crash,1,vehicle overtakes,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+423,43,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,12,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6942340628079021
+424,283,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.759569195508957
+425,237,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8688699215650559
+426,10,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7223223332401033
+427,97,0,0. No Crash,1,vehicle overtakes,0,1,2,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+428,1,0,0. No Crash,1,vehicle overtakes,0,0,0,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+429,354,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,9,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5980508360222799
+43,172,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,8,28,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7865880906677832
+430,6,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,26,46,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.29508116376492316
+431,4,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,3,0,11,14,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6161666590058843
+432,6,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4179616703322039
+433,17,0,0. No Crash,1,vehicle overtakes,0,0,0,26,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+434,33,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,1,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5420833492028604
+435,1,0,0. No Crash,1,vehicle overtakes,0,0,1,72,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+436,48,0,0. No Crash,1,vehicle overtakes,0,0,0,11,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+437,85,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6724711559966108
+438,109,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,92,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.777163146989183
+439,85,-1,0. No Crash,0,unknown,0,0,1,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+44,1,0,0. No Crash,1,pedestrian on the road,0,0,4,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+440,9,0,0. No Crash,1,vehicle overtakes,0,0,0,46,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+441,138,0,0. No Crash,1,vehicle overtakes,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+442,98,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7409263701936597
+443,201,0,0. No Crash,1,vehicle overtakes,0,0,3,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+444,23,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,115,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.48609266775738447
+445,56,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7796478446778119
+446,33,0,0. No Crash,1,vehicle overtakes,0,0,2,53,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+447,153,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+448,129,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,70,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6408077208285206
+449,321,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7646187281608582
+45,64,-1,0. No Crash,0,unknown,2,0,3,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+450,201,0,0. No Crash,1,vehicle overtakes,0,0,1,38,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+451,119,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.622961929192557
+452,35,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+453,131,-1,0. No Crash,0,unknown,0,0,0,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+454,70,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7674371911854941
+455,96,-1,0. No Crash,0,unknown,0,0,0,9,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+456,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,71,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6506492444164492
+457,7,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,5,0,12,20,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.34508448650561274
+458,180,0,0. No Crash,1,animal on the road,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+459,116,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.40364436383826735
+46,171,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+460,171,0,0. No Crash,1,vehicle overtakes,0,0,0,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+461,1,0,0. No Crash,1,vehicle overtakes,0,0,4,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+462,73,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+463,7,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,2,0,23,74,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.762192068463457
+464,90,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,18,16,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5572906896295483
+465,215,-1,0. No Crash,0,unknown,0,0,0,14,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+466,226,0,0. No Crash,1,vehicle overtakes,0,0,7,23,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+467,451,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6742847406864166
+468,269,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6377473221505513
+469,62,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,18,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8406859875848768
+47,326,0,0. No Crash,1,vehicle overtakes,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+470,18,0,0. No Crash,1,vehicle overtakes,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+471,21,0,0. No Crash,1,vehicle overtakes,0,0,1,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+472,68,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,9,0,3,14,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6650736526083775
+473,294,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.825302525106163
+474,180,0,0. No Crash,1,vehicle overtakes,0,0,3,17,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+475,182,0,0. No Crash,1,vehicle overtakes,0,0,0,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+476,32,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+477,19,0,0. No Crash,1,vehicle overtakes,0,0,1,26,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+478,128,0,0. No Crash,1,vehicle overtakes,0,0,3,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+479,48,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,2,9,23,18,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.3231463500173035
+48,25,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.682848775206517
+480,52,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,4,5,2,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6805681442855256
+481,6,0,0. No Crash,1,pedestrian on the road,0,0,4,19,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+482,208,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7302543288469315
+483,4,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8374373900890351
+484,86,0,0. No Crash,1,vehicle overtakes,1,0,9,117,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+485,11,0,0. No Crash,1,vehicle overtakes,0,0,0,36,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+486,175,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7330374111259165
+487,136,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6126379501891279
+488,225,-1,0. No Crash,0,unknown,0,0,0,18,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+489,21,0,0. No Crash,1,vehicle overtakes,0,0,1,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+49,87,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+490,38,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,3,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4824020943391938
+491,35,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,7,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.617146860717979
+492,26,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,2,0,19,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5776061031377865
+493,61,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,4,50,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.735973583828758
+494,177,-1,0. No Crash,0,unknown,0,2,9,16,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+495,138,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,39,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7953207032244173
+496,158,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+497,39,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,11,99,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.768207475221176
+498,9,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,9,59,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6878013646194671
+499,62,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6884222739934921
+5,67,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6119959232979522
+50,42,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,2,12,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6753652356843471
+500,67,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+501,95,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6779579514265061
+502,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7389930313825608
+503,275,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,1,23,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.561367674753791
+504,76,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+505,96,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+506,71,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,6,3,3,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7038263404369354
+507,1,0,0. No Crash,1,vehicle overtakes,0,0,1,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+508,205,0,0. No Crash,1,vehicle overtakes,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+509,169,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,3,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.596533089248963
+51,31,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,14,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4695728643274242
+510,137,0,0. No Crash,1,vehicle overtakes,0,0,0,46,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+511,161,-1,0. No Crash,0,unknown,0,0,2,31,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+512,77,0,0. No Crash,1,vehicle overtakes,0,0,0,20,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+513,1,0,0. No Crash,1,vehicle overtakes,0,0,0,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+514,1,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+515,9,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8558549389256332
+516,232,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+517,231,-1,0. No Crash,0,unknown,0,0,0,12,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+518,22,0,0. No Crash,1,pedestrian on the road,0,0,4,14,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+519,156,0,0. No Crash,1,vehicle overtakes,0,0,1,34,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+52,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6409477522989804
+520,95,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5983923029994977
+521,497,0,0. No Crash,1,vehicle overtakes,0,0,1,54,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+522,41,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,7,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6835911923646927
+523,3,0,0. No Crash,1,vehicle overtakes,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+524,1,0,0. No Crash,1,vehicle overtakes,0,0,0,24,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+525,9,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,6,17,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6205694290742638
+526,26,0,0. No Crash,1,vehicle overtakes,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+527,52,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,6,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7923127856110408
+528,114,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.6473099741287045
+529,569,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,4,27,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5528207945504997
+53,315,0,0. No Crash,1,vehicle overtakes,0,0,0,29,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+530,29,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,1,0,12,14,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.8050006221669228
+531,9,0,0. No Crash,1,vehicle overtakes,0,0,0,25,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+532,176,-1,0. No Crash,0,unknown,0,0,5,22,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+533,204,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4626495547723062
+534,220,0,0. No Crash,1,vehicle overtakes,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+535,105,0,0. No Crash,1,pedestrian on the road,0,0,27,17,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+536,29,0,0. No Crash,1,vehicle overtakes,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+537,4,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7682596688158312
+538,117,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,15,0,0,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.4294567107753637
+539,341,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6638794819235461
+54,69,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,3,0,4,9,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6605564225842134
+540,4,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,7,26,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5177663208196158
+541,52,0,0. No Crash,1,vehicle overtakes,0,0,5,29,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+542,102,0,0. No Crash,1,vehicle overtakes,0,0,2,26,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+543,11,0,0. No Crash,1,vehicle overtakes,0,0,1,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+544,61,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+545,144,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.41246287848764945
+546,102,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,6,16,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5309995797035241
+547,197,0,0. No Crash,1,vehicle overtakes,0,0,1,75,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+548,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,4,0,26,86,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7988950931186702
+549,101,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+55,62,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,1,30,22,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6544244948038169
+550,166,0,0. No Crash,1,pedestrian on the road,9,0,26,38,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+551,183,-1,0. No Crash,0,unknown,0,0,8,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+552,3,0,0. No Crash,1,vehicle overtakes,0,0,0,109,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+553,54,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,4,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4684468865285303
+554,263,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6678637647628785
+555,1,0,0. No Crash,1,vehicle overtakes,0,0,1,17,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+556,225,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7278163954080155
+557,76,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,2,25,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.7569914048910141
+558,148,-1,0. No Crash,0,unknown,0,0,0,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+559,63,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,12,12,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.7126093122966164
+56,240,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+560,128,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6349119583233122
+561,219,0,0. No Crash,1,vehicle overtakes,0,0,1,39,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+562,88,-1,0. No Crash,0,unknown,0,1,0,13,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+563,434,0,0. No Crash,1,vehicle overtakes,0,0,6,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+564,245,0,0. No Crash,1,vehicle overtakes,0,0,1,54,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+565,120,0,0. No Crash,1,pedestrian on the road,0,0,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+566,82,-1,0. No Crash,0,unknown,0,2,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+567,11,0,0. No Crash,1,vehicle overtakes,0,0,0,31,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+568,390,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,6,0,8,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5260822734753676
+569,57,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,78,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7280288549465423
+57,8,0,0. No Crash,1,vehicle overtakes,0,0,4,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+570,5,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,49,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6150802883847255
+571,110,0,0. No Crash,1,vehicle overtakes,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+572,271,-1,0. No Crash,0,unknown,0,0,1,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+573,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,4,2,13,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7187742320246332
+574,1,0,0. No Crash,1,vehicle overtakes,0,1,2,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+575,14,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5900519577653548
+576,166,0,0. No Crash,1,vehicle overtakes,0,0,13,18,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+577,19,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,57,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.767758499771133
+578,73,-1,0. No Crash,0,unknown,0,3,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+579,413,0,0. No Crash,1,pedestrian on the road,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+58,57,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6997160168505473
+580,177,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,4,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7485287541994706
+581,263,-1,0. No Crash,0,unknown,0,0,2,14,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+582,185,-1,0. No Crash,0,unknown,0,3,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+583,91,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,101,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7547618532337937
+584,95,0,0. No Crash,1,vehicle overtakes,0,0,1,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+585,210,-1,0. No Crash,0,unknown,0,0,0,8,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+586,33,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,19,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8302583126616008
+587,130,-1,0. No Crash,0,unknown,0,0,1,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+588,185,-1,0. No Crash,0,unknown,0,0,1,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+589,48,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.856517024983026
+59,271,-1,0. No Crash,0,unknown,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+590,73,-1,0. No Crash,0,unknown,0,0,0,13,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+591,13,0,0. No Crash,1,vehicle overtakes,0,0,1,53,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+592,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,3,0,15,79,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6983258815244852
+593,38,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7397658884893992
+594,6,0,0. No Crash,1,vehicle overtakes,0,0,0,20,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+595,40,-1,0. No Crash,0,unknown,0,0,0,18,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+596,89,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,17,15,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.26663686508166723
+597,245,-1,0. No Crash,0,unknown,0,0,1,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+598,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,91,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7470637178421021
+599,10,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,65,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.633515675083856
+6,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8904448449611664
+60,49,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8714236841028303
+600,52,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6451516973187901
+601,133,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,6,9,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.6542796657870932
+602,106,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,25,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7406289999820077
+603,162,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.647935127273344
+604,56,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,3,84,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6529781452820396
+605,284,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7584772145748139
+606,51,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+607,19,0,0. No Crash,1,vehicle overtakes,0,0,1,40,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+608,430,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6192292966913595
+609,3,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,75,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5068462883383231
+61,569,0,0. No Crash,1,vehicle overtakes,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+610,142,0,0. No Crash,1,vehicle overtakes,0,0,1,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+611,16,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,2,86,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5877969844958661
+612,27,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,18,78,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6647187207709517
+613,2,0,0. No Crash,1,vehicle overtakes,0,2,19,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+614,155,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+615,222,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,0,2,2,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.6693216032325549
+616,70,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+617,3,0,0. No Crash,1,vehicle overtakes,0,0,4,59,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+618,129,-1,0. No Crash,0,unknown,0,0,0,2,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+619,12,0,0. No Crash,1,pedestrian on the road,0,1,2,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+62,159,-1,0. No Crash,0,unknown,1,0,0,28,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+620,47,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+621,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6852033291480009
+622,291,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5906895541802776
+623,55,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+624,213,-1,0. No Crash,0,unknown,0,0,0,25,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+625,12,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.40035779158214735
+626,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,13,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7466264473380831
+627,41,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,13,4,55,47,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.5512505719840247
+628,61,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6658333519011904
+629,125,-1,0. No Crash,0,unknown,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+63,220,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,2,4,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5021818984088268
+630,5,0,0. No Crash,1,vehicle overtakes,0,0,0,18,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+631,35,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,4,7,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.899324581027031
+632,477,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,9,59,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7835173716649932
+633,11,1,4. Other cars collided with person/car/object but ego-car is ok,0,unknown,0,1,13,52,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.,0.3238530984075555
+634,26,0,0. No Crash,1,vehicle overtakes,0,2,8,27,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+635,115,0,0. No Crash,1,vehicle overtakes,0,0,0,23,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+636,189,0,0. No Crash,1,animal on the road,0,1,2,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+637,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7784084847956665
+638,73,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,76,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6705304669279789
+639,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,45,25,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.6875327738724537
+64,8,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,148,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.44458782763541616
+640,36,0,0. No Crash,1,animal on the road,0,1,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+641,427,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7369376397132874
+642,12,1,1. Ego-car collided but did not stop,1,ego-car hits a vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,A collision occurs with the ego car.,0.7173853459125005
+643,299,0,0. No Crash,1,vehicle overtakes,0,0,0,32,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+644,71,0,0. No Crash,1,vehicle overtakes,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+645,200,-1,0. No Crash,0,unknown,0,0,5,17,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+646,261,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,4,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7443397474635496
+647,2,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+648,132,0,0. No Crash,1,vehicle overtakes,0,0,2,21,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+649,47,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,27,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7388969039916993
+65,14,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,56,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.6190894445951768
+650,3,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,7,0,31,57,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5936650705372772
+651,58,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7264946038368423
+652,133,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,20,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5681894311988656
+653,254,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8382781049270593
+654,69,0,0. No Crash,1,vehicle overtakes,0,0,2,54,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+655,12,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7236054501848692
+656,192,-1,0. No Crash,0,unknown,0,0,2,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+657,270,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+658,14,0,0. No Crash,1,vehicle overtakes,0,0,2,12,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+659,21,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,71,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8069100278615952
+66,52,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7427868431806565
+660,282,-1,0. No Crash,0,unknown,0,0,0,14,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+67,182,-1,0. No Crash,0,unknown,0,0,1,48,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+68,103,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,19,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.9041180342435837
+69,2,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,5,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7357953223669358
+7,122,-1,0. No Crash,0,unknown,0,0,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+70,97,0,0. No Crash,1,vehicle overtakes,0,0,7,11,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+71,10,0,0. No Crash,1,vehicle overtakes,0,0,9,40,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+72,1,0,0. No Crash,1,vehicle overtakes,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+73,211,0,0. No Crash,1,vehicle overtakes,0,0,1,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+74,46,0,0. No Crash,1,animal on the road,0,2,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+75,125,0,0. No Crash,1,vehicle overtakes,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+76,205,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7309188014268876
+77,214,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+78,270,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+79,111,0,0. No Crash,1,pedestrian on the road,0,0,1,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+8,39,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,3,0,17,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8041427978563505
+80,220,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8429717867190261
+81,67,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.692900594616292
+82,1,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+83,301,0,0. No Crash,1,animal on the road,0,0,1,17,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+84,125,0,0. No Crash,1,pedestrian on the road,1,0,8,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+85,82,0,0. No Crash,1,vehicle overtakes,0,0,0,23,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+86,218,0,0. No Crash,1,vehicle overtakes,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+87,276,0,0. No Crash,1,vehicle overtakes,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+88,184,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,1,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7407722806930542
+89,107,-1,0. No Crash,0,unknown,0,0,0,7,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+9,150,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+90,8,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,120,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.748905417919159
+91,86,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,3,0,6,35,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.4446024135650089
+92,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.5548505750927
+93,85,0,0. No Crash,1,vehicle overtakes,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+94,65,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,25,89,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.8368351383682715
+95,182,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+96,130,0,0. No Crash,1,vehicle overtakes,0,0,1,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.,0.75
+97,159,-1,0. No Crash,0,unknown,0,0,0,8,Ego-car is driving on a normal road with no issues visible.,No incident occurs.,0.6
+98,106,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,3,4,Ego-car is moving forward; traffic is present ahead.,A collision occurs involving a pedestrian.,0.5718124407743728
+99,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,105,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.,0.7496785944700242

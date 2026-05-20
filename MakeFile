@@ -1,0 +1,31 @@
+ENV?=2_coool
+VIDEOS_DIR?=data_raw/videos
+HEATMAPS_DIR?=data_raw/heatmaps
+
+
+setup:
+conda env create -f env.yml || conda env update -f env.yml
+
+
+metadata:
+python src/utils/video_io.py --videos_dir $(VIDEOS_DIR) --out_csv data/metadata.csv
+
+
+check_heatmaps:
+python src/preprocess/check_heatmaps.py --videos_dir $(VIDEOS_DIR) --heatmaps_dir $(HEATMAPS_DIR) --out_csv data/heatmap_index.csv
+
+
+detect:
+python src/preprocess/run_detection.py --videos_dir $(VIDEOS_DIR) --out_dir data/detections --model yolov8n.pt
+
+
+train:
+python src/train/train_multitask.py
+
+
+infer:
+python src/inference/predict_structured.py
+
+
+submit:
+python src/submission/build_submission.py

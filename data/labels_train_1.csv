@@ -1,0 +1,662 @@
+video,Incident window start frame,Incident Detection,Crash Severity,Ego-car involved,Incident Recognition,Number of Bicyclists/Scooters,Number of animals involved,Number of pedestrians involved,Number of vehicles involved (excluding ego-car),Caption Before Incident,Reason of Incident
+0,47,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,62,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+1,48,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,1,4,6,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+10,175,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+100,80,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+101,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,3,31,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+102,167,-1,0. No Crash,0,pedestrian on the road,0,0,2,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+103,89,-1,0. No Crash,0,pedestrian on the road,0,0,4,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+104,34,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,7,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+105,113,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+106,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,68,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+107,9,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+108,29,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+109,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,2,0,48,60,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+11,16,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+110,33,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+111,20,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,10,62,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+112,52,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+113,41,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+114,71,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,0,0,6,5,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+115,132,0,0. No Crash,1,vehicle drives into another vehicle,0,0,2,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+116,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,1,27,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+117,242,-1,0. No Crash,0,pedestrian on the road,0,0,1,9,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+118,167,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+119,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,4,116,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+12,48,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,7,0,22,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+120,227,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+121,170,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+122,200,-1,0. No Crash,0,unknown,0,0,0,6,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+123,126,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,27,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+124,28,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,124,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+125,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+126,77,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+127,223,-1,0. No Crash,0,unknown,0,0,0,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+128,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,4,1,11,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+129,59,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,15,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+13,33,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,67,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+130,98,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,0,2,12,12,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+131,16,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+132,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,6,28,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+133,18,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+134,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,1,9,47,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+135,319,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,0,0,4,1,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+136,33,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+137,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+138,46,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+139,26,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+14,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+140,37,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,8,0,22,3,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+141,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+142,139,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+143,85,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,35,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+144,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,4,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+145,150,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,13,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+146,53,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,68,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+147,13,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+148,115,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+149,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+15,176,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+150,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+151,250,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,17,30,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+152,74,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+153,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,49,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+154,37,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,10,45,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+155,259,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+156,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+157,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+158,291,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+159,121,0,0. No Crash,1,vehicle drives into another vehicle,0,1,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+16,269,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+160,86,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+161,201,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+162,182,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+163,247,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+164,270,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+165,59,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+166,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,3,19,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+167,31,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,49,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+168,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+169,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,11,8,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+17,17,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+170,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+171,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,63,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+172,291,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,0,0,2,2,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+173,131,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,8,11,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+174,94,-1,0. No Crash,0,pedestrian on the road,0,0,3,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+175,22,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+176,75,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,2,21,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+177,175,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+178,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,1,66,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+179,17,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+18,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,1,0,12,22,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+180,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+181,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+182,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+183,147,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+184,68,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+185,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+186,410,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+187,36,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+188,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,75,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+189,41,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+19,69,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+190,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,94,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+191,57,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,35,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+192,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,3,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+193,56,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,74,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+194,7,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+195,198,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,6,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+196,38,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,19,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+197,288,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+198,75,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+199,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+2,31,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+20,100,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,80,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+200,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,1,8,10,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+201,272,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+202,89,-1,0. No Crash,0,pedestrian on the road,0,0,4,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+203,57,0,0. No Crash,1,vehicle drives into another vehicle,0,2,2,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+204,59,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+205,50,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+206,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+207,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+208,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,3,12,35,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+209,173,1,4. Other cars collided with person/car/object but ego-car is ok,0,pedestrian on the road,0,1,4,0,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+21,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+210,40,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+211,59,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+212,112,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,0,1,9,25,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+213,64,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,18,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+214,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,2,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+215,5,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+216,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,156,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+217,52,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+218,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,83,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+219,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,2,1,52,8,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+22,300,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+220,165,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+221,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+222,1,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,2,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+223,52,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+224,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,19,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+225,16,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,87,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+226,18,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,24,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+227,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,23,52,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+228,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,unknown,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,A collision occurs in front of the ego car.
+229,77,-1,0. No Crash,0,pedestrian on the road,0,0,1,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+23,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+230,85,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+231,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+232,375,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+233,150,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,1,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+234,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+235,67,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+236,115,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,1,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+237,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+238,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,6,0,6,37,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+239,75,0,0. No Crash,1,animal on the road,0,4,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+24,4,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,1,7,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+240,63,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+241,55,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+242,46,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+243,79,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+244,32,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+245,79,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,2,0,7,39,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+246,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+247,295,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+248,24,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,1,42,52,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+249,31,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,6,98,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+25,282,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,27,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+250,61,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+251,24,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,60,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+252,130,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+253,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,14,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+254,78,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,60,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+255,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+256,21,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+257,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,115,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+258,192,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+259,26,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,12,60,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+26,48,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+260,152,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+261,1,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,4,61,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+262,187,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,10,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+263,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,1,0,5,52,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+264,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+265,46,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,64,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+266,31,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,48,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+267,134,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+268,56,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,99,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+269,31,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,2,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+27,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,5,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+270,146,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+271,172,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+272,51,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+273,121,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,3,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+274,174,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+275,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,5,0,59,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+276,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,4,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+277,48,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,1,2,48,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+278,228,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+279,126,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+28,460,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+280,310,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+281,198,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+282,83,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+283,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,82,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+284,26,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+285,184,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,2,2,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+286,54,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,1,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+287,45,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+288,1,0,0. No Crash,1,vehicle drives into another vehicle,0,1,0,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+289,6,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,16,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+29,102,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+290,39,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,2,52,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+291,11,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+292,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,15,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+293,215,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+294,402,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+295,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,3,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+296,19,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,67,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+297,57,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,10,0,18,73,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+298,87,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,90,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+299,75,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,66,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+3,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+30,147,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+300,69,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+301,37,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+302,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,3,11,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+303,47,1,1. Ego-car collided but did not stop,1,pedestrian on the road,0,1,1,1,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+304,1,1,4. Other cars collided with person/car/object but ego-car is ok,0,pedestrian on the road,0,0,29,2,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+305,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,1,0,16,45,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+306,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,9,88,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+307,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,10,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+308,18,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,1,12,70,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+309,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,9,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+31,246,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+310,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,3,5,113,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+311,39,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+312,12,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,4,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+313,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+314,166,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+315,146,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+316,10,1,3. Ego-car collided with at-least one person or cyclist,1,ego-car hits a pedestrian,0,0,11,102,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+317,100,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+318,41,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,1,1,17,21,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+319,98,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+32,107,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+320,41,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,0,0,4,0,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+321,208,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+322,82,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+323,77,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+324,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,2,2,5,42,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+325,145,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+326,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+327,174,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,3,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+328,101,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,52,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+329,414,0,0. No Crash,1,pedestrian on the road,0,0,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+33,65,-1,0. No Crash,0,unknown,0,0,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+330,153,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,1,11,10,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+331,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,10,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+332,17,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,3,80,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+333,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,14,49,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+334,177,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+335,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,2,14,9,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+336,3,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,1,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+337,71,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+338,22,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+339,205,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+34,4,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,1,2,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+340,336,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+341,302,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+342,21,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,49,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+343,83,0,0. No Crash,1,pedestrian on the road,0,2,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+344,62,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+345,80,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+346,25,0,0. No Crash,1,vehicle drives into another vehicle,0,0,3,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+347,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+348,29,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,4,14,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+349,462,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+35,24,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+350,54,0,0. No Crash,1,pedestrian on the road,0,0,2,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+351,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+352,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+353,77,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,5,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+354,91,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,3,6,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+355,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+356,82,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,39,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+357,55,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+358,12,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,2,4,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+359,31,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+36,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,41,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+360,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+361,161,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,9,18,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+362,307,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+363,92,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+364,58,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+365,1,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,2,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+366,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+367,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,3,1,20,39,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+368,100,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,1,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+369,35,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,1,3,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+37,20,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+370,233,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+371,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,3,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+372,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,67,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+373,27,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+374,76,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,53,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+375,9,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,65,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+376,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+377,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,82,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+378,8,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,1,0,6,5,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+379,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,13,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+38,42,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+380,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,72,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+381,32,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+382,348,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,5,4,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+383,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+384,312,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,2,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+385,83,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,30,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+386,84,0,0. No Crash,1,animal on the road,0,1,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+387,395,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+388,101,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,19,9,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+389,301,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+39,59,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,7,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+390,185,-1,0. No Crash,0,pedestrian on the road,0,0,1,3,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+391,41,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+392,130,0,0. No Crash,1,vehicle drives into another vehicle,0,0,1,10,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+393,277,0,0. No Crash,1,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+394,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,8,65,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+395,87,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,8,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+396,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,46,94,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+397,22,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+398,584,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+399,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+4,77,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+40,128,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+400,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,8,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+401,195,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+402,28,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,2,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+403,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,71,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+404,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+405,69,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+406,336,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,1,5,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+407,118,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,3,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+408,72,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+409,247,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,27,8,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+41,74,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,10,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+410,18,0,0. No Crash,1,vehicle drives into another vehicle,0,1,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+411,51,-1,0. No Crash,0,pedestrian on the road,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+412,362,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+413,158,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+414,502,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+415,20,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,37,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+416,78,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+417,18,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,13,56,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+418,26,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,29,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+419,112,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+42,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,2,9,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+420,59,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+421,106,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+422,133,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+423,1,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,12,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+424,132,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+425,9,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+426,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+427,77,0,0. No Crash,1,pedestrian on the road,0,1,2,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+428,5,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+429,354,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,9,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+43,55,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,8,28,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+430,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,1,26,46,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+431,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,3,0,11,14,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+432,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+433,24,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+434,33,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,1,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+435,41,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,72,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+436,69,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+437,85,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+438,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,92,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+439,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+44,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,4,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+440,35,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+441,138,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+442,98,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+443,139,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+444,23,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,115,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+445,52,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+446,20,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,53,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+447,35,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+448,129,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,70,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+449,281,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+45,36,1,4. Other cars collided with person/car/object but ego-car is ok,0,many cars/pedestrians/cyclists collided,2,0,3,1,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+450,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+451,49,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+452,35,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+453,191,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+454,68,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+455,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+456,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,71,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+457,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,5,0,12,20,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+458,180,0,0. No Crash,1,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+459,117,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+46,171,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+460,226,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+461,198,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+462,109,0,0. No Crash,1,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+463,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,23,74,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+464,69,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,18,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+465,17,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+466,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+467,49,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+468,81,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,2,32,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+469,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,18,17,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+47,326,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,5,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+470,4,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+471,190,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+472,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,9,0,3,14,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+473,241,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+474,377,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+475,177,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+476,32,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+477,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+478,128,0,0. No Crash,1,vehicle drives into another vehicle,0,0,3,13,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+479,48,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,2,9,23,18,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+48,24,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+480,52,1,4. Other cars collided with person/car/object but ego-car is ok,0,pedestrian on the road,0,4,5,2,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+481,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,4,19,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+482,106,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+483,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+484,19,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,9,117,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+485,201,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+486,117,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+487,75,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+488,55,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+489,21,0,0. No Crash,1,vehicle drives into another vehicle,0,0,1,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+49,127,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,0,1,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+490,38,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+491,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+492,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,19,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+493,1,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,4,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+494,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,2,9,16,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+495,72,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,4,39,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+496,158,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+497,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,11,99,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+498,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,9,59,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+499,43,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+5,67,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+50,42,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,2,12,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+500,67,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+501,13,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+502,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,51,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+503,275,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,1,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+504,76,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+505,96,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+506,70,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,6,3,3,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+507,5,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+508,13,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+509,105,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,3,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+51,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,14,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+510,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,46,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+511,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+512,20,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+513,41,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+514,58,-1,0. No Crash,0,unknown,0,0,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+515,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+516,232,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+517,24,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+518,167,1,3. Ego-car collided with at-least one person or cyclist,1,ego-car hits a pedestrian,0,0,4,14,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+519,36,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,34,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+52,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,5,38,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+520,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+521,127,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+522,21,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+523,13,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+524,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+525,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,6,17,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+526,26,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,16,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+527,41,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+528,19,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+529,57,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,27,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+53,16,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+530,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,1,0,12,14,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+531,229,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+532,48,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+533,205,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,50,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+534,42,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+535,13,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,27,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+536,32,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,7,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+537,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+538,117,1,4. Other cars collided with person/car/object but ego-car is ok,0,animal on the road,0,15,0,0,Ego-car is moving forward; traffic is present ahead.,A vehicle collides with an animal.
+539,147,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+54,60,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,3,0,4,9,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+540,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,7,26,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+541,162,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,29,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+542,216,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+543,33,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,1,2,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+544,61,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+545,174,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+546,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+547,17,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,75,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+548,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,4,0,26,86,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+549,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+55,6,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,30,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+550,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,9,0,26,38,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+551,227,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,8,5,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+552,113,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,109,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+553,54,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,22,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+554,88,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+555,338,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+556,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+557,76,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,2,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+558,148,-1,0. No Crash,0,unknown,0,0,0,5,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+559,63,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,12,12,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+56,369,0,0. No Crash,1,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+560,128,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+561,283,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,39,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+562,150,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+563,392,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+564,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+565,120,0,0. No Crash,1,pedestrian on the road,0,0,1,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+566,30,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,2,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+567,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,31,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+568,79,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,6,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+569,56,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,78,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+57,8,0,0. No Crash,1,vehicle drives into another vehicle,0,0,4,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+570,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,49,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+571,110,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+572,62,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+573,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,4,2,13,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+574,215,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,1,2,10,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+575,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+576,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,13,18,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+577,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,57,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+578,92,1,4. Other cars collided with person/car/object but ego-car is ok,0,animal on the road,0,3,0,0,Ego-car is moving forward; traffic is present ahead.,A vehicle collides with an animal.
+579,65,0,0. No Crash,1,unknown,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+58,5,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+580,142,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,4,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+581,42,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+582,185,-1,0. No Crash,0,pedestrian on the road,0,3,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+583,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,101,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+584,94,0,0. No Crash,1,vehicle drives into another vehicle,0,0,1,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+585,199,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+586,23,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,2,0,19,58,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+587,105,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+588,185,-1,0. No Crash,0,pedestrian on the road,0,0,1,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+589,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,26,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+59,271,-1,0. No Crash,0,pedestrian on the road,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+590,18,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+591,78,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,53,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+592,4,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,3,0,15,79,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+593,38,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+594,50,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,20,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+595,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+596,41,1,3. Ego-car collided with at-least one person or cyclist,1,ego-car hits a pedestrian,0,0,17,15,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+597,245,-1,0. No Crash,0,pedestrian on the road,0,0,1,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+598,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,91,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+599,10,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,65,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+6,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,24,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+60,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,43,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+600,52,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,19,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+601,60,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,6,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+602,39,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,25,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+603,162,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+604,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,1,3,84,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+605,284,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,9,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+606,51,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+607,136,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+608,9,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,44,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+609,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,75,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+61,569,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,1,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+610,127,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,2,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+611,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,86,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+612,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,18,78,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+613,120,1,4. Other cars collided with person/car/object but ego-car is ok,0,pedestrian on the road,0,2,19,1,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+614,155,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+615,222,1,4. Other cars collided with person/car/object but ego-car is ok,0,pedestrian on the road,0,0,2,2,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+616,70,-1,0. No Crash,0,unknown,0,0,0,1,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+617,19,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,59,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+618,15,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+619,12,1,3. Ego-car collided with at-least one person or cyclist,1,pedestrian on the road,0,1,2,1,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+62,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,0,28,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+620,61,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+621,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+622,12,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,42,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+623,55,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+624,39,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,25,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+625,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,21,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+626,24,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,13,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+627,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,13,4,55,47,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+628,61,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+629,125,-1,0. No Crash,0,pedestrian on the road,0,0,1,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+63,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,2,4,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+630,44,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+631,26,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,4,7,24,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+632,366,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,9,59,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+633,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,13,52,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+634,104,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,2,8,27,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+635,87,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+636,175,0,0. No Crash,1,pedestrian on the road,0,1,2,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+637,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,47,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+638,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,76,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+639,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,45,25,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+64,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,148,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+640,65,0,0. No Crash,1,animal on the road,0,1,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+641,189,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+642,12,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+643,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,32,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+644,16,0,0. No Crash,1,unknown,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+645,294,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+646,261,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,4,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+647,2,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+648,99,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,2,21,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+649,47,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,27,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+65,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,56,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+650,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,7,0,31,57,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+651,58,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+652,45,1,6. One or Multiple vehicles collided but ego-car is fine,0,pedestrian on the road,0,0,20,12,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+653,254,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,16,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+654,7,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,54,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+655,12,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,33,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+656,270,0,0. No Crash,1,pedestrian on the road,0,0,2,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+657,270,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+658,25,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,2,12,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+659,18,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,71,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+66,52,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+660,268,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,14,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+67,35,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,48,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+68,14,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,19,36,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+69,2,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,5,18,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+7,122,-1,0. No Crash,0,unknown,0,0,0,4,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+70,62,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,7,11,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+71,3,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,9,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+72,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,2,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+73,149,0,0. No Crash,1,vehicle drives into another vehicle,0,0,1,3,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+74,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,2,0,5,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+75,98,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,13,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+76,117,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+77,4,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,0,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+78,270,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+79,323,1,4. Other cars collided with person/car/object but ego-car is ok,0,vehicle drives into another vehicle,0,0,1,2,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+8,39,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,3,0,17,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+80,18,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,40,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+81,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,38,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+82,1,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+83,276,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,17,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+84,327,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,1,0,8,15,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+85,200,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,23,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+86,34,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+87,276,0,0. No Crash,1,vehicle drives into another vehicle,0,0,0,4,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+88,184,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,1,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+89,137,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+9,150,-1,0. No Crash,0,unknown,0,0,0,0,Ego-car is driving on a normal road with no issues visible.,No incident occurs.
+90,8,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,120,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+91,1,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,3,0,6,35,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+92,11,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,1,55,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+93,130,1,1. Ego-car collided but did not stop,1,vehicle drives into another vehicle,0,0,0,7,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+94,15,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,25,89,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+95,333,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,6,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+96,130,0,0. No Crash,1,vehicle drives into another vehicle,0,0,1,6,Ego-car is driving when traffic and objects appear closer ahead.,A road user moves into the ego lane area causing a hazardous situation.
+97,144,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,0,8,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
+98,87,1,6. One or Multiple vehicles collided but ego-car is fine,0,many cars/pedestrians/cyclists collided,0,0,3,4,Ego-car is moving forward; traffic is present ahead.,A pedestrian is struck near the ego lane.
+99,30,1,6. One or Multiple vehicles collided but ego-car is fine,0,vehicle drives into another vehicle,0,0,6,105,Ego-car is moving forward; traffic is present ahead.,Two vehicles collide ahead.
